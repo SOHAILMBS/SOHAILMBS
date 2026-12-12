@@ -3,8 +3,8 @@
 
 # Hey 👋 I'm Salman
 
-A Software Robotics Engineer specializing in mobile robots 
-(wheeled, tracked, bipedal, quadruped), robotic manipulators & Mobile manipulation platforms.
+A Robotics Systems Engineer specializing in mobile robots
+(wheeled, tracked, bipedal, quadruped), robotic manipulators & mobile manipulation platforms.
 
 
 ## Skilled in Programming Languages and Software Tools
@@ -89,16 +89,6 @@ A Software Robotics Engineer specializing in mobile robots
   <img src="https://img.shields.io/badge/Visual Studio Code-007ACC?logo=visualstudiocode&logoColor=white&style=for-the-badge" height="40" alt="vscode logo"  />
   <img width="12" />
   
-</div>
-
-## GitHub Stats
-
-- Opensource GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SOHAIL1996&show_icons=true&theme=radical" alt="Salman's GitHub Stats" >
-
-  <img src="https://github-readme-stats.vercel.app/api?username=SOHAILMBS&show_icons=true&theme=radical" alt="Salman's GitHub Stats" />
 </div>
 
 ## Portfolio
